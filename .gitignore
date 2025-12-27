@@ -1,0 +1,17 @@
+# Compiled Java class files
+*.class
+
+# Project-specific binaries
+*.jar
+*.war
+*.ear
+
+# VS Code specific files and folders
+.vscode/
+bin/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
